@@ -19,6 +19,7 @@ Firmware Version | Download Link | MD5
 3.3.0 | [bebop2_update.plf](https://firmware.parrot.com/Drones/090c/3.3.0/ALL/bebop2_update.plf) | 0862cf1dfeb6b7327a1ff80f7922b688
 
 - Make sure nothing is plugged into the Bebop 2's USB port!
+- Make sure your Bebop 2's battery is fully charged!
 - Turn on your Bebop 2.
 - Connect your PC's Wi-Fi to the Bebop 2 (e.g. Bebop2-C123456).
 - Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the firmware to your Bebop 2.
@@ -29,7 +30,7 @@ Firmware Version | Download Link | MD5
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
    - `mv /update/bebop2_update.plf /update/bebopdrone_update.plf`
    - `/usr/bin/pinst_trigger 1`
-   - `reboot`
+   - `/bin/reboot.sh`
 - Wait for about 3 minutes while the Bebop 2 firmware gets installed (the Bebop 2 will reboot twice).
 - Turn on Skycontroller 2, once you get green LED on the controller's power button (Wi-Fi connection), the installation process is completed.
 
