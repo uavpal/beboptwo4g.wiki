@@ -14,7 +14,7 @@ You need a PC for the removal. These instructions should work on the latest OS v
    - Transfer the "beboptwo4g-master" or "beboptwo4g-x.y" folder to the "/internal_000" folder on the Bebop 2.
 - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually to install the softmod.
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
-   - `mv /data/ftp/internal_000/beboptwo-* /tmp/beboptwo4g`
+   - `mv /data/ftp/internal_000/beboptwo4g-* /tmp/beboptwo4g`
    - `chmod +x /tmp/beboptwo4g/*/*_uninstall.sh`
    - `/tmp/beboptwo4g/bebop2/bebop2_uninstall.sh`
    - `/tmp/beboptwo4g/skycontroller2/skycontroller2_uninstall.sh`
