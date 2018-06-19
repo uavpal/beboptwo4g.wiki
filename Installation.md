@@ -2,7 +2,7 @@
 
 Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/beboptwo4g/blob/master/README.md#requirements))
 
-![Modem, Antennas and USB cable](beboptwo4g_hardware.jpg)
+!!! add photo of USB cable and USB modem !!!
 
 Identify the type of Huawei E3372 4G/LTE USB modem you have by opening the cover: there is a sticker close to the SIM tray, showing E3372*x*-nnn.
 
@@ -16,15 +16,10 @@ Identify the type of Huawei E3372 4G/LTE USB modem you have by opening the cover
 
 No additional steps are required for E3372 with firmware 21.x modems.
 
-If you are going to use the antennas, you need to drill holes through the canopy cover. It's recommended to glue the antennas and the modem into the canopy cover as shown in the photo below. Hot glue works fine as well.
+!!! add photo of USB cable and sticky !!!
 
-![Closeup of canopy cover inside with modem, antennas, glue](beboptwo4g_distance_antennas.jpg)
-
-The USB cable needs to be plugged into the modem and the *right* USB port of C.H.U.C.K, as shown in the photo below. As the USB ports are a bit wonky, you might want to prevent the cable from falling out during a flight. We recommend to either
-- put a drop of glue on the plugged-in cable (make sure you can still insert and remove the battery), or
-- use the battery itself to keep the cable snugly plugged it. This works best with an angle cable and the battery slightly elevated (hint: put some bedding below the battery)
-
-![Modem plugged into C.H.U.C.K. showing battery pushing it in](beboptwo4g_usb_angle_cable.jpg)
+The USB cable needs to be plugged into the modem and the Micro USB port behind the Bebop 2 (just below the battery).
+To fix the modem on top of the battery, you can use some foam double-sided tape or Velcro picture hanging strips (to be able to easily attach and remove the modem on multiple batteries).
 
 # Web Accounts
 
@@ -84,7 +79,7 @@ You need a PC for the initial setup (to load the softmod to the Bebop 2 and Skyc
    - `skycontroller2/uavpal/conf/wpa`
    - `skycontroller2/uavpal/conf/ssid`
    - `skycontroller2/uavpal/conf/zt_networkid`
-- Ensure Bebop 2 and Skycontroller 2 are on the latest [Parrot firmware supported by BebopTwo4G](https://github.com/uavpal/beboptwo4g/blob/master/README.md#supportedhw)
+- Ensure Bebop 2 and Skycontroller 2 are on the latest [Parrot firmware supported by BebopTwo4G](https://github.com/uavpal/beboptwo4g/blob/master/README.md#supportedhw), if required you can up-/downgrade the firmware manually (see details for [Bebop 2](https://github.com/uavpal/beboptwo4G/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Bebop-2) here and [Skycontroller 2](https://github.com/uavpal/disco4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Skycontroller-2) here).
 - Ensure there is sufficient storage available on the Bebop 2. This softmod only requires 10 MB, however it will not work if 100% of the internal storage is used by videos. This can be checked in FreeFlight Pro.
 - Turn on your Bebop 2 with the 4G/LTE USB modem plugged in. The modem needs to have a SIM card inside.
 - Ensure no device is plugged into Skycontroller 2 via USB cable.
