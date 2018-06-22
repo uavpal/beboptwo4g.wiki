@@ -1,0 +1,1 @@
+Please see Wiki article [Known Working Mobile Carriers and Settings](https://github.com/uavpal/disco4g/wiki/Known-Working-Mobile-Carriers-and-Settings) in the #Disco4G repository.
