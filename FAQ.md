@@ -1,0 +1,201 @@
+Jump to...
+- [General Questions](#general-questions)
+- [Hardware](#hardware)
+- [Operating Bebop 2 over 4G/LTE](#operating-bebop2-over-4glte)
+- [Software](#software)
+- [Troubleshooting](#troubleshooting)
+***
+# General Questions
+* **Q:** <a name="flighttime">Awesome! Now with virtually no range limit how can I further increase my flight time?</a>
+* **A:** Search the Internet for Parrot Bebop 2 Battery Mod. Sounds like the perfect combination for the 4G/LTE mod. :smile:
+***
+* **Q:** <a name="latency">What is the latency like compared to the normal Wi-Fi connection?</a>
+* **A:** Typically for direct connections (see [this FAQ entry](#indirectconnection)), the latency is below 50 ms. 
+***
+* **Q:** <a name="morehelp">My question is not covered in here, can you help me?</a>
+* **A:** Feel free to [contact us](https://github.com/uavpal/beboptwo4g/blob/master/README.md#contactcontribute)! We will constantly try to add more relevant questions and answers to this FAQ
+***
+* **Q:** <a name="datausage">How much data per hour is required? / What bandwidth is required?</a>
+* **A:**
+
+Video stream resolution | Data usage | Bandwidth required
+--- | --- | ---
+480p | ~1.1 GB/hour | ~2.4 Mbit/s
+720p | ~2.2 GB/hour | ~4.8 Mbit/s
+
+*Tip*: to switch resolution, change the recording resolution in FreeFlight Pro.\
+If recording is set to 1080p, the live video stream will be 480p (default in FeeFlight Pro)\
+If recording is set to 720, the live video stream will be 720p\
+*Note*: the data usage will arise on both SIM cards, depending on your operator. Hence, you might get charged twice for the data usage mentioned above.
+***
+* **Q:** <a name="gpsonly">Is it possible to use the softmod just for real-time location tracking via GPS, but not for video/controls/telemetry? (e.g. to save mobile data)</a>
+* **A:** Absolutely! All you need is to open the Glympse link received via SMS/Push Notification once the Bebop 2 is started. As long as the 4G mode is not initiated via double press on Settings, your Skycontroller 2 will stay on Wi-Fi (green LED). Just fly as usual.\
+If you never want to use the option for 4G/LTE video/controls/telemetry, you can *ignore* the following [installation steps](https://github.com/uavpal/beboptwo4g/wiki/Installation) entirely:
+   - A mobile tethering device is not required.
+   - ZeroTier account does not need to be created.
+   - The following config files do not require to be set:
+      - `bebop2/uavpal/conf/zt_networkid`
+      - `skycontroller2/uavpal/conf/wpa`
+      - `skycontroller2/uavpal/conf/ssid`
+      - `skycontroller2/uavpal/conf/zt_networkid`
+   - `/tmp/beboptwo4g/skycontroller2/skycontroller2_install.sh` does not need to be run (double pressing the Settings button will have no effect)
+   - All steps after `reboot` can be ignored
+***
+* **Q:** <a name="3gswitchover">Does it work on 3G as well? Is there a seamless switch-over from 4G to 3G in case there is no 4G network coverage?</a>
+* **A:** Yes, but it has not been thoroughly tested. For best performance 4G/LTE is recommended.
+***
+* **Q:** <a name="othercharges">Are there any other charges than the mobile data?</a>
+* **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking.
+***
+* **Q:** <a name="bebop2">Does this softmod work on the Parrot Disco as well?</a>
+* **A:** Yes, it does! Head over to [#Disco4G](https://uavpal.com/disco)
+***
+* **Q:** <a name="bebop2disco">Can I use the softmod on my Disco and Bebop 2 with the same Skycontroller 2?</a>
+* **A:** Yes. If the softmod is already installed on your Skycontroller 2, you can safely ignore the installation steps for the controller (i.e. `skycontroller2_install.sh`). Make sure you use the same ZeroTier network ID (`conf/zt_networkid`) for all three devices!
+
+***
+* **Q:** <a name="blueled">Why did you chose blue LED on Skycontroller 2 to indicate 4G/LTE mode?</a>
+* **A:** Inspired by [Rambo III](https://www.youtube.com/watch?v=SEz70ClCetM)
+***
+* **Q:** <a name="affiliation">Is uavpal in any way affiliated to Parrot Drones SAS?</a>
+* **A:** Nope.
+***
+
+# Hardware
+* **Q:** <a name="e3372models">Which Huawei E3372 model is right for me?</a>
+* **A:** There are different models of Huawei E3372 modems: 153, 210, 510, 607. E.g. E3372h-153 is a very common one. Different models support different LTE bands. This is important as most countries regulate frequencies and therefore only a set of LTE bands is available in certain countries, of which again mobile network operators might only use a subset.
+
+E3372 Model | LTE Band supported | _should_* work in
+--- | --- | ---
+153 and 210 | 1,3,7,8,20 | Africa, Asia, Central and South America, Caribbean, Europe, Middle East, Oceania
+510 | 1,2,4,5,7,28 | US (excluding Sprint)
+607 | 1,3,7,8,28,40 | Africa, Asia, Central and South America, Caribbean, Europe, Middle East, Oceania, Russia
+
+*This is only a guideline, you should double check the [LTE bands used by your mobile network operator](https://en.wikipedia.org/wiki/List_of_LTE_networks) and make sure you buy a model that covers at least one supported LTE band.
+
+Huawei E3372 modems are available in two different flavors, Hi-Link mode (firmware 22.x) and Stick mode (firmware 21.x). Both firmware versions can be found on E3372s and E3372h hardware types:
+-  E3372s is slightly older and comes mostly (but not exclusively) in Stick mode.
+-  E3372h is newer and comes mostly (but not exclusively) in Hi-Link mode.
+
+A conversion between Stick and Hi-Link mode is possible in most cases, but the process is not straight-forward.
+
+**E3372 modems in Stick mode (firmware 21.x) are preferred**. We are still working on supporting Hi-Link mode (firmware 22.x) better.
+
+***
+* **Q:** <a name="othermodems">Can I use other USB modems than the Huawei E3372?</a>
+* **A:** Technically yes, but the current scripts only support Huawei E3372. You will need to apply the changes required yourself.
+***
+* **Q:** <a name="e3372leds">What does the Huawei E3372 modem's LED indicate?</a>
+* **A:**
+   - Green, flashing twice every 2s: The USB-Modem is powered on.
+   - Green, flashing once every 0.2s: The software of the USB-Modem is being upgraded.
+   - Green, flashing once every 2s: The USB-Modem is registering with a 2G network.
+   - Cyan, flashing once every 2s: The USB-Modem is registering with a 3G/3G+network.
+   - Blue, flashing once every 2s: The USB-Modem is registering with a 4G network.
+   - Green, solid: The USB-Modem is connected to a 2G network.
+   - Cyan, solid: The USB-Modem is connected to a 3G/3G+ network.
+   - Blue, solid: The USB-Modem is connected to a 4G network.
+***
+* **Q:** <a name="rpi">What happened to the Raspberry Pi?</a>
+* **A:** Right! In the first Youtube video uploaded, there was a Raspberry Pi required to bridge the connection from the Skycontroller 2 to the tethering device. We managed to find a solution without the RPi.\
+RIP RPi! :disappointed_relieved: 
+***
+* **Q:** <a name="dmz">Are there any changes applied to the Huawei E3372 modem?</a>
+* **A:** Yes, we enable (the undocumented) DMZ mode on Hi-Link (firmware 22.x) modems. This gives a better chance for a direct ZeroTier connection without having to use an Internet relay server.
+***
+* **Q:** <a name="buywhere">Where can I purchase the hardware?</a>
+* **A:** Try aliexpress.com, ebay.com or amazon.com (not affiliated)
+***
+
+# Operating Bebop 2 over 4G/LTE
+* **Q:** <a name="weight">Isn't the extra hardware too heavy for the Bebop 2?</a>
+* **A:** No, the modem with cable and antennas only weighs 43g. The Bebop 2 can handle it without a problem.
+***
+* **Q:** <a name="connectionloss">What if the 4G/LTE connection gets interrupted during a flight?</a>
+* **A:** Usually when the video stream starts to get choppy, you are approaching a not spot (area with no mobile phone reception, or not enough bandwidth available). If your 4G/LTE connection gets interrupted, your Bebop 2 will initiate a Return-to-Home (RTH) after a few seconds. This will normally bring back the connection (video stream and controls). In the worst case scenario that there is no reconnection, the Bebop 2 will fly back to the take-off point and initiate auto-landing. It might be advisable to change to Wi-Fi mode as soon as the Bebop 2 is in sight so you can take over for a controlled landing.
+***
+* **Q:** <a name="ffprosignalbars">My video streams gets choppy in certain areas, but FreeFlight is still showing full signal bars. Why?</a>
+* **A:** The signal bars in FreeFlight Pro show the strength of your Wi-Fi connection only. Your Wi-Fi connection is from Skycontroller 2 to your tethering device (probably mobile phone in your pocket). You most likely will always see full bars. There is no easy way to tell the 4G/LTE signal strength of your Bebop 2. 
+***
+* **Q:** <a name="wifidisconnect">What if the Wi-Fi connection to the tethering device is lost/interrupted during a 4G/LTE flight?</a>
+* **A:** The LED on Skycontroller 2 will start to flash red. Currently, there is no auto-reconnect. You will need to manually switch into Wi-Fi mode and then back to 4G/LTE mode. By doing so, it will re-initiate the Wi-Fi connection to your tethering device.
+***
+* **Q:** <a name="geofence">I can't seem to fly past the 2 km mark without my Bebop 2 turning around. Why?</a>
+* **A:** You need to disable Geofence in FreeFlight pro under Setting/Safety. Please note: This will also disable the minimum altitude!
+***
+
+# Software
+* **Q:** <a name="firmwareupdate">Will a firmware upgrade "destroy" the softmod?</a>
+* **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.\
+If you want to downgrade the Bebop 2's firmware, have a look at the steps [here](https://github.com/uavpal/beboptwo4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Bebop-2).
+***
+* **Q:** <a name="removal">Is it possible to uninstall/remove the softmod?</a>
+* **A:** Please see Wiki article [Removing the softmod](https://github.com/uavpal/beboptwo4g/wiki/Removing-the-softmod)
+***
+* **Q:** <a name="reinstall">Can I just reinstall BebopTwo4G? Will anything be overriden?</a>
+* **A:** You can simply follow then [instructions](https://github.com/uavpal/beboptwo4g/wiki/Installation) to reinstall the softmod. There are good reason for reinstallation, we are constantly improving BebopTwo4G, so you might want to reinstall the latest version. Don't forget to set your preferences in the conf files again after downloading the latest version from GitHub, otherwise the existing config files on the Bebop 2 and Skycontroller 2 will get overriden with the example files.
+Note: A reinstallation does not require re-authentication in the ZeroTier Web interface (unless the Network ID has changed in your config file).
+***
+* **Q:** <a name="confchange">I just want to make a change to a config file (e.g. phone number to receive the Glympse link via SMS) - do I need to reinstall everything?</a>
+* **A:** No, not required. You can change the respective config file on your PC using a text editor and upload via ftp directly into /uavpal/conf/ on your Bebop 2.\
+Do not change the config file zt_networkid, it will not be picked up by zerotier. If you need to change your network ID, do a complete removal and reinstall.\
+However, if the config file you want to change is on Skycontroller 2 (e.g. Wi-Fi passphrase), it gets a bit trickier. Reinstall is the easiest option unless you are a Unix/Linux guru.
+***
+* **Q:** <a name="ztdirect">How do I know if zerotier creates a direct connection betweeen Bebop 2 and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?</a>
+* **A:** The following scenarios are possible:\
+a) 2 SIMs same carrier - internal connections allowed - DIRECT\
+b) 2 SIMs same carrier - internal connections blocked, hair-pining might be possible - DIRECT or RELAYED\
+c) 2 SIMs same or different carrier, Bebop 2's SIM with public IP - DIRECT\
+d) 2 SIM different carriers, two symmetric NATs cannot be traversed - RELAYED\
+you can also telnet into your Bebop 2 and manually run `/data/ftp/uavpal/bin/zerotier-one -q listpeers`, look for the line which corresponds to your Skycontroller 2's zerotier ID (can be checked in zerotier's Web UI under Members in the Network tab). If there's a IP address shown on that particular line of the listpeers output, you know it's a direct connection.
+***
+* **Q:** <a name="nozt">Can I use the softmod without zerotier, as I don't want to rely on third-party infrastructure?</a>
+* **A:** You can try [tinc](https://www.tinc-vpn.org) instead, however we do not provide the instructions for it.\
+Or you can [set-up your own zerotier relay server](https://www.zerotier.com/manual.shtml#4_4) (called "moon")
+***
+
+# Troubleshooting
+* **Q:** <a name="indirectconnection">My 4G connection seems very slow. Skycontroller 2 is flashing blue for the longest time and once the video stream starts, it seems delayed and choppy?</a>
+* **A:** Most probably, because zerotier needs to relay the connection via public Internet. Try the following to increase your chance for a direct connection:
+   - The SIM in your E3372 and your phone should be from the same operator
+   - Ideally both SIMs should be on the same plan, i.e. both SIMs should be configured with the same APN (might not be possible if one is prepaid and the other postpaid).
+   - 100% chance for a direct connection if the SIM in the E3372 has a public IP (in most cases not required)
+   - E3372 modems in Stick mode (firmware 21.x) have a better chance of getting a direct connection than modems in Hi-Link mode (firmware 22.x), see [this FAQ entry](#e3372models)
+***
+* **Q:** <a name="doublepress">Double pressing the Settings button on Skycontroller 2 does not (always) trigger the 4G/LTE mode (LED does not start to flash in magenta), anything wrong?</a>
+* **A:** Give it a firm press and wait for about a second before pressing again.\
+If it still does not work and never worked before, repeat the [installation steps](https://github.com/uavpal/beboptwo4g/wiki/Installation). There seems to be an issue whereby in rare cases the installation script returns "All done! :)", but not all files have been copied successfully to Skycontroller 2.
+***
+* **Q:** <a name="binmode">Why does the installer script return `file not found`?</a>
+* **A:** The files have been transferred in ASCII instead of Binary mode. Please start the [Installation](https://github.com/uavpal/beboptwo4g/wiki/Installation) over again and make sure the FTP transfer mode is set to Binary prior to transferring the files.
+***
+* **Q:** <a name="blueflashing">Why does Skycontroller 2's LED keeps flashing blue for minutes until it switches back into Wi-Fi mode (green LED)?</a>
+* **A:** This is almost exclusively related to ZeroTier not being able to create a connection between your Skycontroller 2 and Bebop 2. Please login to the ZeroTier Web UI: [https://my.zerotier.com](https://my.zerotier.com), and check the following under the tab "Networks":
+   - Two members need to be listed (Bebop 2 and Skycontroller 2) - both should indicate status "Online" while Skycontroller 2's LED is flashing blue.
+   - Both need to be authorized (checkbox "Auth?" should be set).
+   - Both need to have "Allow Ethernet Bridging" enabled (click the wrench icon).
+***
+* **Q:** <a name="nosms">I did not receive the SMS with the Glympse link to track my Bebop 2's location, anything I can do?</a>
+* **A:** Make sure the USB modem is successfully connected (blue or cyan solid LED on the modem)
+   - Some SIMs are "data-only" and don't allow you to send SMS. This is a restriction imposed by your mobile network operator.
+   - Some users have reported it worked when omitting the international prefix or just the "+" in front of the number in the `conf/phonenumber` file.
+   - The phone number in `conf/phonenumber` should be the device where you want to receive the SMS with the link (and not the Bebop 2's SIM phone number itself).\
+\
+*Note:* As alternative to SMS, you can also use Push Notifications to receive the Glympse link. Have a look at the [Installation Guide](https://github.com/uavpal/beboptwo4g/wiki/Installation#pushbullet).
+***
+* **Q:** <a name="settingsdialog">Why does the Setting dialog appears quickly on FreeFlight Pro when I double press Settings on Skycontroller 2?</a>
+* **A:** The Settings button will always open the Dialog when flight mode (full-screen video) in FreeFlight Pro. We have chosen a double press for the switch-over between 4G/LTE and Wi-fi for two reasons: 1. An unintentional press on the button will not trigger the switch-over, and 2. As the Settings dialog cannot be suppressed, a double press will at least close the dialog again.
+***
+* **Q:** <a name="wififail">Skycontroller 2 is trying to connect to a tethering device such as an iPhone, it keeps flashing magenta for some time and is then falling back to green (Wi-Fi mode).</a>
+* **A:**
+   - Make sure you set the config files `ssid` and `wpa` correctly.
+   - For iOS: the curly apostrophe (single quote sign) in the Hotspot's name can be an issue, e.g. "Name’s iPhone". Quick fix: remove any special characters (e.g. "My iPhone"). This can be done in Settings &rarr; General &rarr; About &rarr; Name. If you want to use the straight apostrophe sign (e.g. "Name's iPhone") instead, you need to rename it in iTunes as the iOS keyboard does not offer straight apostrophes.
+   - For iOS: if Personal Hotspot was activated for a long time, it stops broadcasting itself. This is a known iOS issue. You might need to disable and re-enable Personal Hotspot, or even restart your iOS device.
+***
+* **Q:** <a name="bebop2debug">How can I debug issues on the Bebop 2?</a>
+* **A:** You can connect your PC via Wi-Fi to the Bebop 2 and telnet into 192.168.42.1
+***
+* **Q:** <a name="sc2debug">How can I debug issues on Skycontroller 2?</a>
+* **A:** a) You can connect your PC via Wi-Fi to the Bebop 2 (see above) and run adb there to connect to Skycontroller 2\
+b) You can directly connect from your PC to Skycontroller 2 using a USB Ethernet adapter on Skycontroller 2 connected via Ethernet to your PC. You need adb which is freely available for all major OS platforms. The Apple USB Ethernet Adapter (MC704ZM/A) is known to work.
+***
