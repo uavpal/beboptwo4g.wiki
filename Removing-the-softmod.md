@@ -2,7 +2,7 @@ In case you want to entirely remove the BebopTwo4G softmod from your Bebop 2 and
 
 You need a PC for the removal. These instructions should work on the latest OS versions of Windows, macOS and GNU/Linux.
 
-- [Download .zip archive](https://github.com/uavpal/beboptwo4g/archive/master.zip) of the latest softmod scripts and binaries
+- [Download .zip archive](https://github.com/uavpal/beboptwo4g/archive/v1.1.zip) of the latest softmod scripts and binaries
 - Unzip contents (the extraction process automatically creates a new folder "beboptwo4g-master" or "beboptwo4g-x.y", where by x.y is the release version number)
 - Turn on your Bebop 2.
 - Ensure no device is plugged into Skycontroller 2 via USB cable.
