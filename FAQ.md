@@ -131,6 +131,9 @@ RIP RPi! :disappointed_relieved:
 ***
 
 # Software
+* **Q:** <a name="releasenotes">Where can I find the Release Notes?</a>
+* **A:** [Here](https://github.com/uavpal/beboptwo4g/releases/)
+***
 * **Q:** <a name="firmwareupdate">Will a firmware upgrade "destroy" the softmod?</a>
 * **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.\
 If you want to downgrade the Bebop 2's firmware, have a look at the steps [here](https://github.com/uavpal/beboptwo4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Bebop-2).
