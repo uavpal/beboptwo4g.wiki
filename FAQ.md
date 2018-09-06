@@ -134,9 +134,22 @@ RIP RPi! :disappointed_relieved:
 * **Q:** <a name="releasenotes">Where can I find the Release Notes?</a>
 * **A:** [Here](https://github.com/uavpal/beboptwo4g/releases/)
 ***
-* **Q:** <a name="firmwareupdate">Will a firmware upgrade "destroy" the softmod?</a>
-* **A:** Partially yes. Safe answer: Follow the setup instructions again step by step.\
-If you want to downgrade the Bebop 2's firmware, have a look at the steps [here](https://github.com/uavpal/beboptwo4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Bebop-2).
+* **Q:** <a name="firmwareupdate">Do I need to reinstall the softmod after a firmware upgrade/downgrade?</a>
+* **A:** If the firmware upgrade was for the Bebop 2 only (and not for Skycontroller 2), you can simply run the following steps
+   - Turn on your Bebop 2 and connect your PC's Wi-Fi to the Bebop 2 (e.g. Bebop2-C123456).
+   - Press the Bebop 2's power button four times in a row to enable the telnet server.
+   - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually.
+      - `telnet 192.168.42.1`
+      - `mount -o remount,rw /`
+      - `mkdir -p /etc/ppp/peers`
+      - `ln -s /data/ftp/uavpal/conf/lte /etc/ppp/peers/lte`
+      - `ln -s /data/ftp/uavpal/conf/70-huawei-e3372.rules /lib/udev/rules.d/70-huawei-e3372.rules`
+      - `ln -s /data/ftp/uavpal/conf/ntp.conf /etc/ntp.conf`
+      - `reboot`
+
+*Note:* all configuration files on the Bebop 2 will be retained.
+
+If you upgraded/downgraded Skycontroller 2's firmware, or if the above steps did not work, you should do a full Re-installation according to the [Installation Instructions](https://github.com/uavpal/beboptwo4g/wiki/Installation). Please note, that the configuration files needs to be set again.
 ***
 * **Q:** <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
 * **A:** Two options:
