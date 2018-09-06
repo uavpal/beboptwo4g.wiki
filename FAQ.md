@@ -49,7 +49,7 @@ If you never want to use the option for 4G/LTE video/controls/telemetry, you can
 * **Q:** <a name="othercharges">Are there any other charges than the mobile data?</a>
 * **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking.
 ***
-* **Q:** <a name="bebop2">Does this softmod work on the Parrot Disco as well?</a>
+* **Q:** <a name="disco">Does this softmod work on the Parrot Disco as well?</a>
 * **A:** Yes, it does! Head over to [#Disco4G](https://uavpal.com/disco)
 ***
 * **Q:** <a name="bebop2disco">Can I use the softmod on my Disco and Bebop 2 with the same Skycontroller 2?</a>
