@@ -26,7 +26,7 @@ Firmware Version | Download Link | MD5
    - Connect via FTP to 192.168.42.1 (**IMPORTANT: use Port 51 instead of the default 21!** no username/password required)
    - Transfer bebop2_update.plf to the "/" folder on the Bebop 2.
 - Press the Bebop 2's power button four times to enable the telnet server.
-- Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands to manually install a firmware file.
+- Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually (line by line) to install a firmware file.
    - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
    - `mv /update/bebop2_update.plf /update/bebopdrone_update.plf`
    - `/usr/bin/pinst_trigger 1`
