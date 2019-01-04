@@ -92,7 +92,7 @@ You need a PC for the initial setup (to load the softmod to the Bebop 2 and Skyc
 - Turn on your Bebop 2 with the 4G/LTE USB modem plugged in. The modem needs to have a SIM card inside.
 - Ensure no device is plugged into Skycontroller 2 via USB cable.
 - Turn on Skycontroller 2 and wait until it's connected to the Bebop 2 via Wi-Fi (green LED).
-- Connect your PC's Wi-Fi to the Bebop 2 (e.g. Bebop2-C123456).
+- Connect your PC's Wi-Fi to the Bebop 2 (e.g. Bebop2-123456).
 - Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the softmod to your Bebop 2.
    - Connect via FTP to 192.168.42.1 (no username/password required)
    - You have to set the transfer type to Binary (not ASCII). In FileZilla under Edit &rarr; Settings... &rarr; Transfers &rarr; FTP: File Types &rarr; Default transfer type &rarr; change from Auto to Binary.
