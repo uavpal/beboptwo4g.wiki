@@ -1,6 +1,6 @@
 **Preparation**
 * Charge your batteries!
-* Ensure the device connected to Skycontroller 2 via USB is *not* Wi-Fi connected to the Bebop 2. Disable auto-join for Bebop 2's SSID (e.g. Bebop2-C123456) or disable Wi-Fi entirely.
+* Ensure the device connected to Skycontroller 2 via USB is *not* Wi-Fi connected to the Bebop 2. Disable auto-join for Bebop 2's SSID (e.g. Bebop2-123456) or disable Wi-Fi entirely.
 * Disable Geofence in FreeFlight Pro if you want to overcome the 2 km max. limit
 
 **Ready, 4G, go!**
