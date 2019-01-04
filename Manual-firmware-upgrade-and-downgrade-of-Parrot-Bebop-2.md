@@ -21,7 +21,7 @@ Firmware Version | Download Link | MD5
 - Make sure nothing is plugged into the Bebop 2's USB port!
 - Make sure your Bebop 2's battery is fully charged!
 - Turn on your Bebop 2.
-- Connect your PC's Wi-Fi to the Bebop 2 (e.g. Bebop2-C123456).
+- Connect your PC's Wi-Fi to the Bebop 2 (e.g. Bebop2-123456).
 - Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the firmware to your Bebop 2.
    - Connect via FTP to 192.168.42.1 (**IMPORTANT: use Port 51 instead of the default 21!** no username/password required)
    - Transfer bebop2_update.plf to the "/" folder on the Bebop 2.
