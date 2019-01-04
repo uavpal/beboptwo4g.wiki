@@ -138,7 +138,7 @@ RIP RPi! :disappointed_relieved:
 ***
 * **Q:** <a name="firmwareupdate">Do I need to reinstall the softmod after a firmware upgrade/downgrade?</a>
 * **A:** If the firmware upgrade was for the Bebop 2 only (and not for Skycontroller 2), you can simply run the following steps
-   - Turn on your Bebop 2 and connect your PC's Wi-Fi to the Bebop 2 (e.g. Bebop2-C123456).
+   - Turn on your Bebop 2 and connect your PC's Wi-Fi to the Bebop 2 (e.g. Bebop2-123456).
    - Press the Bebop 2's power button four times in a row to enable the telnet server.
    - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually.
       - `telnet 192.168.42.1`
