@@ -32,7 +32,7 @@ To fix the modem on top of the battery, you can use some foam double-sided tape 
 # Web Accounts
 
 ## Glympse
-**&rarr; Optional, if you want GPS real-time location tracking using Glympse App**
+**&rarr; Optional, if you want GPS real-time location tracking using Glympse App ([see FAQ on why you should use Glympse](https://uavpal.com/bebop2/faq#whyglympse))**
 
 Create a free Glympse Developer account at https://developer.glympse.com/account/create
 - Complete the form using a valid e-mail address.
