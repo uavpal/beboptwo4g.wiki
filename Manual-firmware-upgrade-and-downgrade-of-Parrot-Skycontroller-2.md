@@ -15,7 +15,7 @@ Firmware Version | Download Link | MD5
 - Turn on your Bebop 2.
 - Turn on your Skycontroller 2.
 - Make sure your Bebop 2's and Skycontroller 2's batteries are fully charged!
-- Connect your PC's Wi-Fi to the Bebop 2 (e.g. Bebop2-C123456).
+- Connect your PC's Wi-Fi to the Bebop 2 (e.g. Bebop2-123456).
 - Wait for the Skycontroller 2 to connect to Bebop 2 via Wi-Fi (green solid LED on the controller).
 - Use an FTP tool (e.g. [FileZilla](https://filezilla-project.org/download.php?type=client)) to upload the firmware to your Bebop 2.
    - Connect via FTP to 192.168.42.1 (no username/password required)
