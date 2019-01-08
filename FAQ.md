@@ -105,9 +105,6 @@ RIP RPi! :disappointed_relieved:
 * **Q:** <a name="powerconsumption">How much extra power does the 4G/LTE modem consume?</a>
 * **A:** The Huawei E3372 modem draws 0.10A - 0.15A under full load. The power consumed by the 4G/LTE modems is not significant (less than 5%). Additionally, not fully utilizing the Wi-Fi antennas during a 4G/LTE flight, saves a fair bit of power as well.
 ***
-* **Q:** <a name="dmz">Are there any changes applied to the Huawei E3372 modem?</a>
-* **A:** Yes, we enable (the undocumented) DMZ mode on Hi-Link (firmware 22.x) modems. This gives a better chance for a direct ZeroTier connection without having to use an Internet relay server.
-***
 * **Q:** <a name="buywhere">Where can I purchase the hardware?</a>
 * **A:** Try aliexpress.com, ebay.com or amazon.com (not affiliated)
 ***
@@ -143,11 +140,8 @@ RIP RPi! :disappointed_relieved:
    - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually.
       - `telnet 192.168.42.1`
       - `mount -o remount,rw /`
-      - `mkdir -p /etc/ppp/peers`
-      - `ln -s /data/ftp/uavpal/conf/lte /etc/ppp/peers/lte`
       - `sed -i 's/exit 0/\/data\/ftp\/uavpal\/bin\/uavpal_usbmode.sh \&\nexit 0/g' /etc/init.d/rcS`
       - `ln -s /data/ftp/uavpal/conf/70-huawei-e3372.rules /lib/udev/rules.d/70-huawei-e3372.rules`
-      - `ln -s /data/ftp/uavpal/conf/ntp.conf /etc/ntp.conf`
       - `reboot`
 
 *Note:* all configuration files on the Bebop 2 will be retained.
