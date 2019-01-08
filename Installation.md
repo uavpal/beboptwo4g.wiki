@@ -20,19 +20,10 @@ Get the hardware needed (see [Hardware under Requirements](https://github.com/ua
 
 ![Modem, Antennas and USB cable](https://uavpal.com/img/beboptwo4g-hw.jpg)
 
-Identify the Huawei E3372 4G/LTE USB modem's firmware by plugging it into a PC first:
-- If a web browser automatically starts and opens http://192.168.8.1 or http://192.168.0.1, you have a Hi-Link (firmware 22.x) modem.
-- If nothing happens or the "Mobile Partner" application starts, you have a "Stick-Mode" (firmware 21.x) modem and can safely ignore the following section.
-
-**For Hi-Link modems (firmware 22.x) only:**
-- Go to Settings &rarr; Dial-up &rarr; Profile Management: set your mobile network operator's APN correctly (if unsure, consult your mobile provider or try [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html))
-- Leave all other settings to default
-- If you are getting an Internet connection via the 4G/LTE modem on your PC, you should be all set.
-
-![Modem plugged into Bebop 2](https://uavpal.com/img/beboptwo4g-pluggedin.jpg)
-
 The USB cable needs to be plugged into the modem and the Micro USB port behind the Bebop 2 (just below the battery).
 To fix the modem on top of the battery, you can use some foam double-sided tape or Velcro picture hanging strips (to be able to easily attach and remove the modem on multiple batteries).
+
+![Modem plugged into Bebop 2](https://uavpal.com/img/beboptwo4g-pluggedin.jpg)
 
 # Web Accounts
 
@@ -87,7 +78,7 @@ You need a PC for the initial setup (to load the softmod to the Bebop 2 and Skyc
    - `bebop2/uavpal/conf/glympse_apikey` (only required for GPS tracking via Glympse)
    - `bebop2/uavpal/conf/phonenumber` (only required for GPS tracking via Glympse)
    - `bebop2/uavpal/conf/pushbullet` (only required for GPS tracking via Glympse)
-   - `bebop2/uavpal/conf/apn` (not required for E3372 modems with firmware 22.x)
+   - `bebop2/uavpal/conf/apn` (check [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html) if unsure)
    - `bebop2/uavpal/conf/zt_networkid`
    - `skycontroller2/uavpal/conf/wpa`
    - `skycontroller2/uavpal/conf/ssid`
