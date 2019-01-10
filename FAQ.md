@@ -259,9 +259,12 @@ If you have accidentally removed a member in the ZeroTier Web UI, it will be blo
    - For iOS: if Personal Hotspot was activated for a long time, it stops broadcasting itself. This is a known iOS issue. You might need to disable and re-enable Personal Hotspot, or even restart your iOS device.
 ***
 * **Q:** <a name="bebop2debug">How can I debug issues on the Bebop 2?</a>
-* **A:** You can connect your PC via Wi-Fi to the Bebop 2 and telnet into 192.168.42.1
+* **A:** You can connect your PC via Wi-Fi to the Bebop 2 and telnet into 192.168.42.1\
+By running the command `ulogcat | grep uavpal` you see the log messages created by the softmod.
 ***
 * **Q:** <a name="sc2debug">How can I debug issues on Skycontroller 2?</a>
-* **A:** a) You can connect your PC via Wi-Fi to the Bebop 2 (see above) and run adb there to connect to Skycontroller 2\
-b) You can directly connect from your PC to Skycontroller 2 using a USB Ethernet adapter on Skycontroller 2 connected via Ethernet to your PC. You need adb which is freely available for all major OS platforms. The Apple USB Ethernet Adapter (MC704ZM/A) is known to work.
+* **A:** a) Make sure your Skycontroller 2 is connected to the Bebop 2 via Wi-Fi (green Power LED on the controller). You can first connect to Bebop 2 (see above) using telnet and run `/data/ftp/uavpal/bin/uavpal_sc2adb.sh` to hop on to Skycontroller 2.\
+*or*\
+b) You can directly connect from your PC to Skycontroller 2 using a USB Ethernet adapter on Skycontroller 2 connected via Ethernet to your PC. You need the tool `adb` which is freely available for all major OS platforms. The Apple USB Ethernet Adapter (MC704ZM/A) is known to work.\
+By running the command `ulogcat | grep uavpal` you see the log messages created by the softmod.
 ***
