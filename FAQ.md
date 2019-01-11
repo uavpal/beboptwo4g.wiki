@@ -131,7 +131,7 @@ RIP RPi! :disappointed_relieved:
 # Software
 * **Q:** <a name="releasenotes">Where can I find the Release Notes (Change Log) and links to download older releases?</a>
 * **A:** Release Notes and Download Archives can be found [here](https://github.com/uavpal/beboptwo4g/releases).\
-If you are interested in the latest Beta version, check out [this FAQ article](#beta)
+If you are interested in the latest Beta version, check out [this FAQ article](#beta).
 ****
 **Q:** <a name="firmwareupdate">Do I need to reinstall the softmod after a firmware upgrade/downgrade?</a>
 * **A:** If the firmware upgrade was for the Bebop 2 only (and not for Skycontroller 2), you can simply run the following steps
@@ -163,7 +163,12 @@ If the softmod was/is already working fine, you can skip the following steps:
    - the phone/tablet running FreeFlight Pro runs out of battery or crashes
    - Skycontroller 2 runs out of battery
 
-Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: signal strength of the 4G modem, connection details, latency and battery voltage (important for some of the Li-Ion battery mods).
+Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: the name label (e.g. Bebop2-12345) is followed by detailed telemetry data, e.g. `Sig:4G/70% Alt:45m Bat:86%/12.09V Ltn:28ms [D]`
+   - `Sig:4G/70%` - the mobile signal of the drone's modem. 3G vs. 4G and the signal strength in percentage, derived from the RSSI dBm
+   - `Alt:45m` - the current altitude in meters, relative to the take-off point
+   - `Bat:86%/12.09V` - battery capacity in percentage and voltage (important for some of the Li-Ion battery mods)
+   - `Ltn:28ms` - latency between the controller and the drone (shown in Wi-Fi and 4G mode)
+   - `[D] / [R]` - indication whether the [ZeroTier connection](#ztdirect) is [D] direct (low latency, full throughput) or [R] relayed via ZeroTier's cloud infrastructure (higher latency, limited throughput)
 ***
 * **Q:** <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
 * **A:** Two options:
@@ -181,13 +186,15 @@ Note: A reinstallation does not require re-authentication in the ZeroTier Web in
 * **A:** No, not required. You can change the respective config file on your PC using a text editor and upload via ftp directly into /uavpal/conf/ on your Bebop 2.\
 However, if the config file you want to change is on Skycontroller 2 (e.g. Wi-Fi passphrase), it gets a bit trickier. Reinstall is the easiest option unless you are a Unix/Linux guru.
 ***
-* **Q:** <a name="ztdirect">How do I know if ZeroTier creates a direct connection between Bebop 2 and Skycontroller 2 or if it uses an Internet relay (lower performance, higher latency)?</a>
-* **A:** The following scenarios are possible:\
-a) 2 SIMs same carrier - internal connections allowed - DIRECT\
-b) 2 SIMs same carrier - internal connections blocked, hair-pining might be possible - DIRECT or RELAYED\
-c) 2 SIMs same or different carrier, Bebop 2's SIM with public IP - DIRECT\
-d) 2 SIM different carriers, two symmetric NATs cannot be traversed - RELAYED\
-you can also telnet into your Bebop 2 and manually run `/data/ftp/uavpal/bin/zerotier-one -q listpeers`, look for the line which corresponds to your Skycontroller 2's zerotier ID (can be checked in zerotier's Web UI under Members in the Network tab). If there's a IP address shown on that particular line of the listpeers output, you know it's a direct connection.
+* **Q:** <a name="ztdirect">Under what circumstances does ZeroTier create a direct connection (low latency, full throughput) between Bebop 2 and Skycontroller 2, and when does it use an Internet relay (higher latency, limited throughput)?</a>
+* **A:** The following scenarios are possible:
+   - 2 SIMs same carrier - internal connections allowed - **direct**
+   - 2 SIMs same carrier - internal connections blocked, NAT traversal might be possible - mostly **direct**, some **relayed**
+   - 2 SIMs same or different carrier, at least one SIM with public IP - **direct**
+   - 2 SIM different carriers, two symmetric NATs cannot be traversed - **relayed**
+
+Check out our list of [Known Working Mobile Carriers and Settings](https://uavpal.com/bebop2/wiki/Known-Working-Mobile-Carriers-and-Settings), to see if ZeroTier is able to get a Direct or Relayed connection per carrier.\
+[Glympse indicates](#whyglympse) whether the current connection is direct or relayed ([D] or [R]).
 ***
 * **Q:** <a name="nozt">Can I use the softmod without zerotier, as I don't want to rely on third-party infrastructure?</a>
 * **A:** You can try [tinc](https://www.tinc-vpn.org) instead, however we do not provide the instructions for it.\
