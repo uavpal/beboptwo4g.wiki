@@ -1,4 +1,5 @@
-- Download the Bebop 2 firmware you want to install. Please also see Parrot's [Release Notes](https://community.parrot.com/t5/Bebop-2-Knowledge-Base/Release-note/ta-p/73).
+- Download the Bebop 2 firmware you want to install.
+- These firmware files are only working for the Parrot Bebop 2 and Parrot Bebop 2 Power - **not** for the Parrot Bebop-Pro Thermal.
 
 Firmware Version | Download Link | MD5
 --- | --- | ---
