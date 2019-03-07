@@ -7,7 +7,10 @@
 :---: | :---:
 Instruction Video - Part 1 | Instruction Video - Part 2
 
-Thanks Gus for compiling the videos! :relaxed:
+Sigue Paso a Paso los pasos del video tutorial en Español:
+[Parte 1 (Pasos previos)](https://www.youtube.com/watch?v=TyUhekAIEcM) - [Parte 2 (Instalando el Mod)](https://www.youtube.com/watch?v=ZY7IPgTG5zY&t=26s)
+
+Thanks Gus and Ivan for compiling the videos! :relaxed:
 
 # Need help?
 [![UAVPAL Slack Workspace](https://uavpal.com/img/slack.png)](https://uavpal.com/slack)
