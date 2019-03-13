@@ -8,7 +8,7 @@
 Instruction Video - Part 1 | Instruction Video - Part 2
 
 Sigue Paso a Paso los pasos del video tutorial en Español:
-[Parte 1 (Pasos previos)](https://www.youtube.com/watch?v=TyUhekAIEcM) - [Parte 2 (Instalando el Mod)](https://www.youtube.com/watch?v=ZY7IPgTG5zY&t=26s)
+[Parte 1 (Pasos previos)](https://www.youtube.com/watch?v=TyUhekAIEcM) - [Parte 2 (Instalando el Mod)](https://www.youtube.com/watch?v=ZY7IPgTG5zY) - [Parte 3 (Preparación)](https://www.youtube.com/watch?v=h0ho2XQAUQE)
 
 Thanks Gus and Ivan for compiling the videos! :relaxed:
 
