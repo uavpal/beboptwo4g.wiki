@@ -16,6 +16,7 @@ LED: solid blue (Bebop 2 is connected via 4G/LTE)
 6. Plug in FreeFlight Pro device into Skycontroller 2 via USB cable.
 7. Wait for video streams to start (takes between 10 and 20 seconds)
 8. Press the take-off button and fly! :grinning:
+9. It is recommended to bring the Bebop 2 up to a safe altitude first (at least above the tree line/tallest buildings around). In case you experience a disconnection during the flight, the Bebop 2 will Return-To-Home by itself at the highest flown altitude (of the current flight).
 
 **Switch back to Wi-Fi during flight**
 1. Double press Settings button on Skycontroller 2.\
