@@ -90,8 +90,8 @@ You need a PC for the initial setup (to load the softmod to the Bebop 2 and Skyc
 - Unzip contents (the extraction process automatically creates a new folder "beboptwo4g-master" or "beboptwo4g-x.y", where by x.y is the release version number)
 - Use a text editor (e.g. Windows Notepad or macOS TextEdit) to modify the following configuration files. For each of the files, read the description inside the file and replace the first line's example with your own setting. 
    - `bebop2/uavpal/conf/glympse_apikey` (only required for GPS tracking via Glympse)
-   - `bebop2/uavpal/conf/phonenumber` (only required for GPS tracking via Glympse)
-   - `bebop2/uavpal/conf/pushbullet` (only required for GPS tracking via Glympse)
+   - `bebop2/uavpal/conf/phonenumber` (only required for GPS tracking via Glympse and/or microSD card insertion/removal notifications)
+   - `bebop2/uavpal/conf/pushbullet` (only required for GPS tracking via Glympse and/or microSD card insertion/removal notifications)
    - `bebop2/uavpal/conf/apn` (check [this list](https://www.hw-group.com/products/HWg-Ares/HWg-Ares_GSM_APN_en.html) if unsure)
    - `bebop2/uavpal/conf/zt_networkid`
    - `skycontroller2/uavpal/conf/wpa`
