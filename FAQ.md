@@ -78,7 +78,6 @@ E3372 Model | LTE Band supported | _should_* work in
 Huawei E3372 modems are available in two different flavors, Hi-Link mode (firmware 22.x) and Stick mode (firmware 21.x). Both firmware versions can be found on E3372s and E3372h hardware types:
    -  E3372s is slightly older and comes mostly (but not exclusively) in Stick mode.
    -  E3372h is newer and comes mostly (but not exclusively) in Hi-Link mode.
-
 A conversion between Stick and Hi-Link mode is possible in most cases, but the process is not straight-forward.
 
 Both types work with the 4G/LTE softmod. We recommend the E3372h modem with Hi-Link.
@@ -175,7 +174,6 @@ Additionally, Glympse shows more 4G/LTE relevant data than FreeFlight Pro: the n
    - `Bat:86%/12.09V` - battery capacity in percentage and voltage (important for some of the Li-Ion battery mods)
    - `Ltn:28ms` - latency between the controller and the drone (shown in Wi-Fi and 4G mode)
    - `[D] / [R]` - indication whether the [ZeroTier connection](#ztdirect) is [D] direct (low latency, full throughput) or [R] relayed via ZeroTier's cloud infrastructure (higher latency, limited throughput)
-
 ***
 * **Q:** <a name="telnetmacos">telnet is no longer available on newer version of Apple's macOS, how to install the softmod then?</a>
 * **A:** Two options:
