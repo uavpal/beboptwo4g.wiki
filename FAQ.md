@@ -274,6 +274,8 @@ If you have accidentally removed a member in the ZeroTier Web UI, it will be blo
 * **Q:** <a name="debug">How can I debug issues on the Bebop 2?</a>
 * **A:** You can connect your PC via Wi-Fi to the Bebop 2 and telnet into 192.168.42.1\
 By running the command `ulogcat | grep uavpal` you see the log messages created by the softmod.
+
+All logs on the Bebop 2 are only stored in memory and are therefore lost after the Bebop 2 is shutdown. To persist the kernel and user logs on the internal storage: create an empty file `/data/ftp/uavpal/conf/debug`, the softmod will then write all logs into `/data/ftp/internal_000/Debug/ulog_debug_{date/time}.log`, these log files can easily be retrieved via ftp (in `/Debug`) as well.
 ***
 * **Q:** <a name="sc2debug">How can I debug issues on Skycontroller 2?</a>
 * **A:** a) Make sure your Skycontroller 2 is connected to the Bebop 2 via Wi-Fi (green Power LED on the controller). You can first connect to Bebop 2 (see above) using telnet and run `/data/ftp/uavpal/bin/uavpal_sc2adb.sh` to hop on to Skycontroller 2.\
