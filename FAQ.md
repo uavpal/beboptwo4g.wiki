@@ -49,6 +49,13 @@ If you never want to use the option for 4G/LTE video/controls/telemetry, you can
 * **Q:** <a name="othercharges">Are there any other charges than the mobile data?</a>
 * **A:** Depending on your mobile network operator, you might get charged for the SMS containing the Glympse link for GPS tracking.
 ***
+* **Q:** <a name="sdcard">How can I record videos and photos to a microSD card instead of the internal storage (which is limited to 8 GB)?</a>
+* **A:** You need a microSD card (formatted as FAT32). Once you insert it into the Huawei modem (most models come with an integrated microSD card reader, such as the E3372), the Bebop 2 will automatically record videos and photos to it. The Huawei modem itself needs to be plugged into the Bebop 2 via the USB OTG cable.
+   - Whenever a microSD card is inserted into the modem, the Bebop 2's power button LED will change to dark and quickly get brighter to indicate that videos and photos will now be **recorded to the microSD card**.
+   - Whenever a microSD card is removed from the modem (or the Bebop 2 could not detect/mount the file system), the Bebop 2's power button LED will change to bright and quickly get darker. This indicates that all videos and photos will be **recorded to the internal storage**.
+
+In addition, the Bebop 2 will send a Push Notification/SMS for the events above to your mobile device (if configured).
+***
 * **Q:** <a name="disco">Does this softmod work on the Parrot Disco as well?</a>
 * **A:** Yes, it does! Head over to [#Disco4G](https://uavpal.com/disco)
 ***
