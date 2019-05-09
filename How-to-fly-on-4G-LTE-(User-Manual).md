@@ -25,4 +25,4 @@ LED: flashing red (trying to associate to Bebop 2 and obtaining IP address)\
 LED: solid green (Bebop 2 is connected via Wi-Fi)
 2. Continue to fly! (on limited range though :confused:)
 
-*Note:* It is not advised to switch to Wi-Fi while the Bebop 2 is just above the take off point. Switching to Wi-Fi will cause 4G/LTE to disconnect, which will put the Bebop 2 into Return-To-Home mode. As it's already above the take off point, it will initiate landing. In case the switch-over to Wi-Fi (around 5-10 seconds) takes too long, the landing might end in a unplanned tree visit.
+:warning: **Note**: It is not advised to switch to Wi-Fi while the Bebop 2 is just above the take off point. Switching to Wi-Fi will cause 4G/LTE to disconnect, which will put the Bebop 2 into Return-To-Home mode. As it's already above the take off point, it will initiate landing. In case the switch-over to Wi-Fi (around 5-10 seconds) takes too long, the landing might end in a unplanned tree visit.
