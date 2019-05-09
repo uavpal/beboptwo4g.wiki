@@ -8,7 +8,7 @@ Jump to...
 # General Questions
 :question: <a name="flighttime">Awesome! Now with virtually no range limit how can I further increase my flight time?</a>
 
-:a: Search the Internet for Parrot Bebop 2 Battery Mod. Sounds like the perfect combination for the 4G/LTE mod. :smile:
+:a: Search the Internet for Parrot Bebop 2 Battery Mod. We also have a dedicated channel #batteries in our [Slack community](https://uavpal.com/slack). Sounds like the perfect combination for the 4G/LTE mod. :smile:
 ***
 :question: <a name="latency">What is the latency like compared to the normal Wi-Fi connection?</a>
 
