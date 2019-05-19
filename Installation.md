@@ -19,9 +19,10 @@ Instructions too technical? Having trouble installing the softmod? We have a gre
 
 # Hardware
 
-Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/disco4g/blob/master/README.md#requirements))
+Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/beboptwo4g/blob/master/README.md#requirements))
 
-![Modem, Antennas and USB cable](https://uavpal.com/img/beboptwo4g-hw.jpg)
+![Huawei E3372h Modem](https://uavpal.com/img/e3372-modem.jpg)
+![USB OTG Cable for Parrot Bebop 2](https://uavpal.com/img/usbotg_cable_bebop2.jpg)
 
 The USB cable needs to be plugged into the modem and the Micro USB port behind the Bebop 2 (just below the battery).
 To fix the modem on top of the battery, you can use some foam double-sided tape or Velcro picture hanging strips (to be able to easily attach and remove the modem on multiple batteries).
@@ -93,7 +94,7 @@ You need a PC for the initial setup (to load the softmod to the Bebop 2 and Skyc
    - `skycontroller2/uavpal/conf/wpa`
    - `skycontroller2/uavpal/conf/ssid`
    - `skycontroller2/uavpal/conf/zt_networkid`
-- Ensure Bebop 2 and Skycontroller 2 are on the latest [Parrot firmware supported by BebopTwo4G](https://github.com/uavpal/beboptwo4g/blob/master/README.md#supportedhw), if required you can up-/downgrade the firmware manually (see details for [Bebop 2](https://github.com/uavpal/beboptwo4G/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Bebop-2) here and [Skycontroller 2](https://github.com/uavpal/disco4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Skycontroller-2) here).
+- Ensure Bebop 2 and Skycontroller 2 are on the latest [Parrot firmware supported by BebopTwo4G](https://github.com/uavpal/beboptwo4g/blob/master/README.md#requirements), if required you can up-/downgrade the firmware manually (see details for [Bebop 2](https://github.com/uavpal/beboptwo4G/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Bebop-2) here and [Skycontroller 2](https://github.com/uavpal/beboptwo4g/wiki/Manual-firmware-upgrade-and-downgrade-of-Parrot-Skycontroller-2) here).
 - Ensure there is sufficient storage available on the Bebop 2. This softmod only requires 10 MB, however it will not work if 100% of the internal storage is used by videos. This can be checked in FreeFlight Pro.
 - Turn on your Bebop 2 with the 4G/LTE USB modem plugged in. The modem needs to have a SIM card inside.
 - Ensure no device is plugged into Skycontroller 2 via USB cable.
