@@ -13,7 +13,7 @@ You need a PC for the removal. These instructions should work on the latest OS v
    - You have to set the transfer type to Binary (not ASCII). In FileZilla under Edit &rarr; Settings... &rarr; Transfers &rarr; FTP: File Types &rarr; Default transfer type &rarr; change from Auto to Binary.
    - Transfer the "beboptwo4g-master" or "beboptwo4g-x.y" folder to the "/internal_000" folder on the Bebop 2.
 - Open a Command Prompt (Windows)/Terminal (macOS/Linux) and Copy/Paste the following commands manually (line by line) to remove the softmod.
-   - `telnet 192.168.42.1` (If you get an error under Windows, make sure the [Telnet Client is installed](https://www.technipages.com/windows-10-enable-telnet))
+   - `telnet 192.168.42.1` (If you are getting "command not found" or "... is not recognized as an internal or external command", please check [this FAQ article](https://uavpal.com/bebop2/faq#telnet) first)
    - `mv /data/ftp/internal_000/beboptwo4g-* /tmp/beboptwo4g`
    - `chmod +x /tmp/beboptwo4g/*/*_uninstall.sh`
    - `/tmp/beboptwo4g/bebop2/bebop2_uninstall.sh`
