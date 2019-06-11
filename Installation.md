@@ -21,9 +21,6 @@ Instructions too technical? Having trouble installing the softmod? We have a gre
 
 Get the hardware needed (see [Hardware under Requirements](https://github.com/uavpal/beboptwo4g/blob/master/README.md#requirements))
 
-![Huawei E3372h Modem](https://uavpal.com/img/e3372-modem.jpg)
-![USB OTG Cable for Parrot Bebop 2](https://uavpal.com/img/usbotg_cable_bebop2.jpg)
-
 The USB cable needs to be plugged into the modem and the Micro USB port behind the Bebop 2 (just below the battery).
 To fix the modem on top of the battery, you can use some foam double-sided tape or Velcro picture hanging strips (to be able to easily attach and remove the modem on multiple batteries).
 
