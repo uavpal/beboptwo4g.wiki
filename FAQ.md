@@ -64,6 +64,8 @@ If you never want to use the option for 4G/LTE video/controls/telemetry, you can
 
 In addition, the Bebop 2 will send a Push Notification/SMS for the events above to your mobile device (if configured).
 
+:warning: **Note**: this feature only works on the latest Bebop 2 firmware version (4.7.1).
+
 :warning: **Note**: there are [different speed classes of (micro)SD cards](https://www.sdcard.org/consumers/choices/speed_class/img/video_speed%20class_01.jpg):
 
 For 720p video recording, you will require at least an
